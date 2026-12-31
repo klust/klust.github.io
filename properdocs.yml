@@ -5,7 +5,7 @@ site_description: >-
   Home page and GitHub landing page of Kurt Lust
 
 theme:
-  name: material
+  name: materialx
   # We'll customise the team (basically a simpler footer)
   custom_dir: overrides
   features:
